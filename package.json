@@ -1,0 +1,33 @@
+{
+  "name": "jira-universal-server",
+  "version": "0.1.0",
+  "description": "Remote MCP (HTTP/SSE) server for Jira Cloud and Jira Data Center",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "jira-universal-server": "dist/index.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "jira", "model-context-protocol", "atlassian"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.15.0",
+    "dotenv": "^17.4.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
